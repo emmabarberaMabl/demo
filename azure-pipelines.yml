@@ -15,5 +15,6 @@ steps:
   inputs:
     apiKey: 'Zsxfm91d40YIL9230hCt5Q'
     applicationId: 'PsQhCuYP8JK4MhkdyuAL5Q-a'
+    labels: 'EB'
     environmentId: 'QEIFkQq0Jb4HB3yJIXrvUA-e'
     awaitCompletion: true
